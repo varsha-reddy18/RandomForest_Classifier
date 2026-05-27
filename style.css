@@ -1,0 +1,141 @@
+/* =====================================
+BACKGROUND
+===================================== */
+
+.stApp {
+
+    background: linear-gradient(
+        to right,
+        #ffe4e6,
+        #ffffff
+    );
+}
+
+/* =====================================
+HEADER
+===================================== */
+
+.main-header {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.main-header h1 {
+
+    color: #db2777;
+
+    font-size: 42px;
+}
+
+.main-header p {
+
+    color: #6b7280;
+
+    font-size: 18px;
+}
+
+/* =====================================
+SIDEBAR
+===================================== */
+
+section[data-testid="stSidebar"] {
+
+    background: linear-gradient(
+        to bottom,
+        #f9a8d4,
+        #ffffff
+    );
+}
+
+/* =====================================
+CARD
+===================================== */
+
+.card {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+}
+
+/* =====================================
+PREDICTION BOX
+===================================== */
+
+.prediction-box {
+
+    background: linear-gradient(
+        to right,
+        #ec4899,
+        #f9a8d4
+    );
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    color: white;
+
+    margin-top: 20px;
+}
+
+/* =====================================
+BUTTON
+===================================== */
+
+.stButton > button {
+
+    width: 100%;
+
+    background: #ec4899;
+
+    color: white;
+
+    border-radius: 10px;
+
+    padding: 12px;
+
+    border: none;
+
+    font-size: 18px;
+}
+
+.stButton > button:hover {
+
+    background: #db2777;
+
+    color: white;
+}
+
+/* =====================================
+METRIC BOX
+===================================== */
+
+[data-testid="metric-container"] {
+
+    background: #fff1f2;
+
+    border: 1px solid #f9a8d4;
+
+    padding: 15px;
+
+    border-radius: 12px;
+}
